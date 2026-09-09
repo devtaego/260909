@@ -1,0 +1,5 @@
+from investment_game import StockGame
+
+
+if __name__ == "__main__":
+	StockGame().run()
